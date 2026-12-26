@@ -4,6 +4,8 @@ A (50,17,5) covering design is a collection of 17-element subsets (blocks) of {1
 
 **C(50,17,5) ≤ 807.**
 
+Archived with a DOI at Zenodo: https://doi.org/10.5281/zenodo.25665642 (version 1.0, 26 December 2026).
+
 ## What was known
 
 | Source | Blocks | Read on |
